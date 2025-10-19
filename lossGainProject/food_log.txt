@@ -1,0 +1,5 @@
+banana | 10g | Breakfast | 20 kcal
+egg | 2g | Breakfast | 3 kcal
+noodles | 100g | Midnight Snack | 200 kcal
+
+Total Calories: 223.1 kcal

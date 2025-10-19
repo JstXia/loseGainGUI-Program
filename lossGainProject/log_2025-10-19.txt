@@ -1,0 +1,2 @@
+Food: Banana | Weight: 22g | Portion: Small | Meal: Breakfast | Calories: 17.6 kcal
+Banana,22.0,Small,Breakfast,17.6
